@@ -26,7 +26,7 @@ export function Header({
       <header className="app-header">
         <div className="brand-wrapper">
           <div className="brand-title">
-            <span className="brand-logo-orb">🎙️</span>
+            <img src="/lanai-logo.png" alt="LanAI Logo" className="brand-logo-img" />
             <span>{t.appTitle}</span>
             <span className="logo-badge">ALL INDIA</span>
           </div>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/lanai-logo.png" alt="LanAI Logo" width="160" />
+</p>
+
 # LanAI – Speak. Manage. Grow.
 
 **Pan-India Voice-First Shop Manager & Live Voice Translator**
